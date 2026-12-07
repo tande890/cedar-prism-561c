@@ -3,5 +3,5 @@
 //! Author：FDE WorkMate
 
 fn main() {
-	println!("Hello from the sandbox.");
+    println!("Hello from the sandbox.");
 }
